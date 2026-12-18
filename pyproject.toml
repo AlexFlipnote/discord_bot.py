@@ -3,13 +3,13 @@ name = "discord_bot.py"
 version = "0.0.1"
 requires-python = ">=3.11"
 dependencies = [
-    "discord-http>=3.3.0",
+  "discord-http>=3.3.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pyright>=1.1.401",
-    "ruff>=0.11.13",
+  "pyright>=1.1.401",
+  "ruff>=0.11.13",
 ]
 
 [tool.ruff]
